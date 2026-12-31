@@ -1,7 +1,7 @@
 class AiMemory < Formula
   desc "Persistent memory server and lifecycle hooks for AI coding agents"
   homepage "https://github.com/akitaonrails/ai-memory"
-  version "3.8.4"
+  version "3.8.5"
   license "MIT"
 
   livecheck do
@@ -11,11 +11,11 @@ class AiMemory < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-macos-aarch64.tar.gz"
-      sha256 "08d40e04ada9ec63debd2625e0f556cbe57a0b6c1e5e489235c08f80b96ea0b6"
+      url "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-macos-aarch64.tar.gz"
+      sha256 "fee221ee1ea9e1626c7bded1177f6c5138437cc693cd1d36fb59379c60775617"
     elsif Hardware::CPU.intel?
-      url "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-macos-x86_64.tar.gz"
-      sha256 "d2eb2e6a3805ebffa1c07a5ce8bb499cdbc58dbc449c08b1ffae9770fd81e7ed"
+      url "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-macos-x86_64.tar.gz"
+      sha256 "71c5b281bccf048777fbbd7e698c2ff56831f598e1d849a3b13f1387bbdea04b"
     end
   end
 
